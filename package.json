@@ -1,0 +1,29 @@
+{
+  "name": "orya-fragrances",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "build": "tsc --noEmit && vite build --configLoader runner && node prerender.mjs",
+    "preview": "vite preview --configLoader runner"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.2.11",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@fontsource/noto-sans-arabic": "^5.2.8",
+    "@tailwindcss/vite": "^4.1.11",
+    "gsap": "^3.13.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
