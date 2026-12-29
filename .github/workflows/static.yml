@@ -25,7 +25,7 @@ jobs:
           cache: npm
       - uses: actions/configure-pages@v5
         id: pages
-      - run: unzip -q orya-assets.zip -d public/images
+      - run: mkdir -p public/images && unzip -q orya-assets.zip -d public/images
       - run: npm ci
       - run: npm run build
         env:
